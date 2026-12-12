@@ -1,8 +1,8 @@
-/* Support, Datenschutz, Impressum, 404: the same paper and fonts as the start page (design „Heft“ of the app). */
+/* Support, Datenschutz, Impressum, 404: the same page colours and fonts as the start page. */
 @font-face{font-family:"PT Serif";font-weight:700;font-display:swap;src:url(../fonts/PT_Serif-Web-Bold.woff2) format("woff2")}
 @font-face{font-family:"PT Sans";font-weight:400;font-display:swap;src:url(../fonts/PT_Sans-Web-Regular.woff2) format("woff2")}
 @font-face{font-family:"PT Sans";font-weight:700;font-display:swap;src:url(../fonts/PT_Sans-Web-Bold.woff2) format("woff2")}
-:root{--paper:#F2EDE3;--surface:#FBF8F2;--ink:#1D2330;--soft:#575C68;--line:#E2DACB;--line2:#CFC5B2;--tinte:#26355C;--red:#C23B2A;
+:root{--paper:#FFFFFF;--surface:#F5F6F8;--ink:#1D2330;--soft:#575C68;--line:#E4E7EC;--line2:#CDD2DA;--tinte:#26355C;--red:#C23B2A;
   --serif:"PT Serif",Georgia,serif;--sans:"PT Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
 html{background:var(--paper);-webkit-text-size-adjust:100%;text-size-adjust:100%}
